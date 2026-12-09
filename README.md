@@ -6,19 +6,19 @@ Una sola dependencia (`requests`). Python ≥ 3.10. Requiere DAOP Core ≥ 1.4.0
 
 ## Instalar
 
-El repositorio es privado: se instala desde Git con una versión fija.
+Se instala desde Git con una versión fija (repositorio público; no requiere credenciales).
 
 ```bash
-pip install "daop-core-client @ git+https://github.com/Diegojedap/daop-sdk-python@v0.1.0"
+pip install "daop-core-client @ git+https://github.com/Diegojedap/daop-sdk-python@v0.1.1"
 ```
 
 En `requirements.txt`:
 
 ```
-daop-core-client @ git+https://github.com/Diegojedap/daop-sdk-python@v0.1.0
+daop-core-client @ git+https://github.com/Diegojedap/daop-sdk-python@v0.1.1
 ```
 
-En CI o en el servidor de despliegue hace falta acceso de lectura al repo (deploy key o token con `contents:read`).
+Fija siempre una etiqueta (`@vX.Y.Z`) y revisa el [CHANGELOG](CHANGELOG.md) antes de subir de versión.
 
 ## Configurar
 
@@ -86,4 +86,4 @@ Los tests usan un Core falso (sin red). Cada versión se prueba además contra l
 
 **Publicar una versión:** subir `version` en `pyproject.toml` y `__version__`, actualizar el CHANGELOG (con la versión mínima de Core), y crear la etiqueta `vX.Y.Z`. Los productos actualizan la etiqueta en su `requirements.txt`.
 
-Licencia propietaria ([LICENSE](LICENSE)).
+Licencia propietaria de código visible ([LICENSE](LICENSE)): puede instalarse y usarse para integrarse con DAOP Core; no es software libre.

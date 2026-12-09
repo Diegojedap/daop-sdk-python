@@ -8,7 +8,7 @@ from daop_core.cliente import (
     validar_url,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 # Versión mínima de DAOP Core con la que se probó este SDK (API /servicios y /auth)
 CORE_MINIMO = "1.4.0"
 

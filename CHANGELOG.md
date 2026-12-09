@@ -2,6 +2,13 @@
 
 Versionado semántico. Cada versión indica la versión mínima de DAOP Core con la que se probó (`daop_core.CORE_MINIMO`).
 
+## [0.1.1] - 2026-12-09
+
+### Cambiado
+- El repositorio pasa a ser público para que los productos públicos (Agente DAOP) puedan
+  instalarlo sin credenciales. Licencia propietaria de código visible: uso permitido solo para
+  integrarse con DAOP Core.
+
 ## [0.1.0] — 2026-12-09
 
 Primera versión, extraída de `jarvis/core_cliente.py` del Agente DAOP y convertida en una clase configurable.

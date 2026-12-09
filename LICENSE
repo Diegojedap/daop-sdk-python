@@ -1,23 +1,23 @@
-DAOP Core Client (SDK) — Licencia Propietaria
+DAOP Core Client (SDK) — Licencia Propietaria de Código Visible
 
 Copyright (c) 2026 DAOP Technology. Todos los derechos reservados.
 
-Este software y su código fuente son propiedad de DAOP Technology y están
-protegidos por las leyes de derechos de autor. Constituyen información
-confidencial y secretos comerciales de DAOP Technology.
+El código fuente de este software se publica para que pueda consultarse e
+instalarse, pero NO es software libre ni de código abierto.
+
+Se concede permiso, sin coste, para descargar, instalar y ejecutar este software
+sin modificar, con el único fin de integrar aplicaciones con la plataforma
+DAOP Core de DAOP Technology, conforme a los términos de servicio de dicha
+plataforma.
 
 Queda prohibido, sin autorización previa y por escrito de DAOP Technology:
 
-  1. Copiar, reproducir, distribuir o publicar el código, total o parcialmente.
-  2. Modificar, adaptar o crear obras derivadas.
-  3. Usar el software con fines comerciales fuera del ecosistema DAOP.
-  4. Realizar ingeniería inversa, descompilar o desensamblar el software.
-  5. Sublicenciar, vender, alquilar o transferir el software a terceros.
-
-El acceso a este repositorio se concede únicamente a personas y organizaciones
-expresamente autorizadas por DAOP Technology (empleados, colaboradores y
-partners bajo acuerdo). Dicho acceso no otorga ningún derecho de propiedad ni
-licencia de uso más allá de lo pactado por escrito.
+  1. Redistribuir, sublicenciar, vender o publicar el software, total o
+     parcialmente, salvo como dependencia instalada de una aplicación integrada
+     con DAOP Core.
+  2. Modificarlo, adaptarlo o crear obras derivadas para usarlo con servicios
+     distintos de DAOP Core.
+  3. Usar las marcas o nombres de DAOP Technology sin autorización.
 
 EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
 IMPLÍCITA. EN NINGÚN CASO DAOP TECHNOLOGY SERÁ RESPONSABLE DE RECLAMACIONES,
